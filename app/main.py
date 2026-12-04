@@ -5,6 +5,7 @@ from app.core.logging_config import logger
 
 
 app = FastAPI()
+# Testing feature branch
 logger.info("FastAPI application started successfully.")
 
 @app.get("/")
